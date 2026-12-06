@@ -44,66 +44,55 @@ Events:
 Teams:
   - number: 1
     school: Austin Area Homeschoolers
-    school abbreviation: AAH
     city: Austin
     state: TX
   - number: 2
     school: Alamo Heights High School
-    school abbreviation: AHHS
     suffix: Blue
     city: San Antonio
     state: TX
   - number: 3
     school: Alamo Heights High School
-    school abbreviation: AHHS
     suffix: Gold
     city: San Antonio
     state: TX
   - number: 4
-    school: BASIS Cedar Park HS
-    school abbreviation: BCP
+    school: BASIS Cedar Park
     suffix: Varsity
     city: Cedar Park
     state: TX
   - number: 5
-    school: BASIS Cedar Park HS
-    school abbreviation: BCP
+    school: BASIS Cedar Park
     suffix: JV
     city: Cedar Park
     state: TX
   - number: 6
     school: Bridgeland High School
-    school abbreviation: BHS
     suffix: Blue
     city: Cypress
     state: TX
   - number: 7
     school: Bridgeland High School
-    school abbreviation: BHS
     suffix: Orange
     city: Cypress
     state: TX
   - number: 8
     school: Cypress Falls High School
-    school abbreviation: Cypress Falls
     suffix: Gold
     city: Houston
     state: TX
   - number: 9
     school: Cypress Falls High School
-    school abbreviation: Cypress Falls
     suffix: Green
     city: Houston
     state: TX
   - number: 10
     school: Cypress Woods High School
-    school abbreviation: Cypress Woods
     suffix: A
     city: Cypress
     state: TX
   - number: 11
     school: Cypress Woods High School
-    school abbreviation: Cypress Woods
     suffix: B
     city: Cypress
     state: TX
@@ -118,101 +107,87 @@ Teams:
     city: Sugar Land
     state: TX
   - number: 14
-    school: Elkins High School
+    school: Lawrence E. Elkins High School
     suffix: Blue
     city: Missouri City
     state: TX
   - number: 15
-    school: Elkins High School
+    school: Lawrence E. Elkins High School
     suffix: Gold
     city: Missouri City
     state: TX
   - number: 16
     school: Fulshear High School
-    school abbreviation: Fulshear
     suffix: Purple
     city: Fulshear
     state: TX
   - number: 17
     school: Fulshear High School
-    school abbreviation: Fulshear
     suffix: White
     city: Fulshear
     state: TX
   - number: 18
     school: George Ranch High School
-    school abbreviation: GRHS
     city: Richmond
     state: TX
   - number: 19
-    school: Guy M Sconzo Early College High School
-    school abbreviation: SECHS
+    school: Guy M. Sconzo Early College High School
     city: Humble
     state: TX
   - number: 20
-    school: Harmony School of Innovation-Sugar Land
-    school abbreviation: HSI-Sugar Land
+    school: Harmony School of Innovation - Sugar Land
     city: Sugar Land
     state: TX
   - number: 21
     school: Hendrickson High School
-    school abbreviation: HHS
     suffix: Bear Nye
     city: Pflugerville
     state: TX
   - number: 23
     school: Jack E. Singley Academy
-    school abbreviation: Singley
     city: Irving
     state: TX
   - number: 24
-    school: Jersey Village HS
-    school abbreviation: JVHS
+    school: Jersey Village High School
     city: Houston
     state: TX
   - number: 25
     school: John B. Connally High School
-    school abbreviation: John B Connally
     suffix: Black
     city: Austin
     state: TX
   - number: 26
     school: John B. Connally High School
-    school abbreviation: John B Connally
     suffix: Green
     city: Austin
     state: TX
   - number: 27
     school: Jordan High School
-    school abbreviation: Jordan HS
     suffix: Black
     city: Fulshear
     state: TX
   - number: 28
     school: Jordan High School
-    school abbreviation: Jordan HS
     suffix: Gold
     city: Fulshear
     state: TX
   - number: 29
     school: Katy High School
-    suffix: Team Red
+    suffix: Red
     city: Katy
     state: TX
   - number: 30
     school: Katy High School
-    suffix: Team White
+    suffix: White
     city: Katy
     state: TX
   - number: 31
     school: Langham Creek High School
-    school abbreviation: Langham Creek
     suffix: Black
     city: Houston
     state: TX
   - number: 32
     school: Langham Creek High School
-    school abbreviation: Langham Creek
     suffix: Red
     city: Houston
     state: TX
@@ -230,73 +205,64 @@ Teams:
     state: TX
   - number: 35
     school: McNeil High IB World School
-    suffix: Blue Team
+    suffix: Blue
     city: Austin
     state: TX
   - number: 36
     school: McNeil High IB World School
-    suffix: Green Team
+    suffix: Green
     city: Austin
     state: TX
   - number: 37
-    school: Michael E. DeBakey High School for Health Professions
-    school abbreviation: DeBakey
-    suffix: Team A
+    school: DeBakey High School for Health Professions
+    school abbreviation: DeBakey High School
+    suffix: A
     city: Houston
     state: TX
   - number: 38
-    school: Michael E. DeBakey High School for Health Professions
-    school abbreviation: DeBakey
-    suffix: Team B
+    school: DeBakey High School for Health Professions
+    school abbreviation: DeBakey High School
+    suffix: B
     city: Houston
     state: TX
   - number: 39
     school: NYOS Charter School
-    school abbreviation: NYOS
     city: Austin
     state: TX
   - number: 40
     school: Obra D. Tompkins High School
-    school abbreviation: Obra D. Tompkins
     suffix: Crimson
     city: Katy
     state: TX
   - number: 41
     school: Obra D. Tompkins High School
-    school abbreviation: Obra D. Tompkins
     suffix: Navy
     city: Katy
     state: TX
   - number: 42
     school: Richland High School
-    school abbreviation: RHS
     city: Prosper
     state: TX
   - number: 43
     school: Ridge Point High School
-    school abbreviation: RPHS
     suffix: '1'
     city: Missouri City
     state: TX
   - number: 44
     school: Ridge Point High School
-    school abbreviation: RPHS
     suffix: '2'
     city: Missouri City
     state: TX
   - number: 45
-    school: St. Agnes Academy
-    school abbreviation: St. Agnes
+    school: Saint Agnes Academy
     city: Houston
     state: TX
   - number: 46
     school: Cypress Creek High School
-    school abbreviation: Cy Creek
     city: Houston
     state: TX
   - number: 47
     school: Saint John's School
-    school abbreviation: St. John's
     suffix: Black
     city: Houston
     state: TX
@@ -312,7 +278,6 @@ Teams:
     state: TX
   - number: 50
     school: Summer Creek High School
-    school abbreviation: SCHS
     city: Houston
     state: TX
   - number: 51
@@ -327,12 +292,10 @@ Teams:
     state: TX
   - number: 53
     school: Tomball High School
-    school abbreviation: THS
     city: Tomball
     state: TX
   - number: 54
     school: Trinity Christian Academy
-    school abbreviation: TCA
     city: Addison
     state: TX
   - number: 55
@@ -340,26 +303,22 @@ Teams:
     city: Houston
     state: TX
   - number: 56
-    school: William B Travis High School
-    school abbreviation: Travis HS
-    suffix: Team A
+    school: William B. Travis High School
+    suffix: A
     city: Richmond
     state: TX
   - number: 57
-    school: William B Travis High School
-    school abbreviation: Travis HS
-    suffix: Team B
+    school: William B. Travis High School
+    suffix: B
     city: Richmond
     state: TX
   - number: 58
     school: William P. Clements High School
-    school abbreviation: Clements
     suffix: A
     city: Sugar Land
     state: TX
   - number: 59
     school: William P. Clements High School
-    school abbreviation: Clements
     suffix: B
     city: Sugar Land
     state: TX
