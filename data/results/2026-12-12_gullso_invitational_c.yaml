@@ -1,6 +1,6 @@
 Tournament:
   name: GullSO Science Olympiad Invitational
-  short name: GullSO Invitational
+  short name: GullSO
   location: Canyon Middle School
   state: nCA
   level: Invitational
@@ -358,7 +358,7 @@ Placings:
     place: 6
   - team: 33
     event: Engineering CAD
-    place: 10
+    place: 6
   - team: 33
     event: Experimental Design
     place: 6
@@ -430,7 +430,7 @@ Placings:
     place: 11
   - team: 10
     event: Engineering CAD
-    place: 8
+    place: 4
   - team: 10
     event: Experimental Design
     place: 4
@@ -502,7 +502,7 @@ Placings:
     place: 13
   - team: 41
     event: Engineering CAD
-    place: 17
+    place: 18
   - team: 41
     event: Experimental Design
     place: 14
@@ -646,7 +646,7 @@ Placings:
     place: 18
   - team: 6
     event: Engineering CAD
-    place: 3
+    place: 5
   - team: 6
     event: Experimental Design
     place: 11
@@ -718,7 +718,7 @@ Placings:
     place: 14
   - team: 43
     event: Engineering CAD
-    place: 12
+    place: 7
   - team: 43
     event: Experimental Design
     place: 13
@@ -790,7 +790,7 @@ Placings:
     place: 4
   - team: 8
     event: Engineering CAD
-    place: 15
+    place: 13
   - team: 8
     event: Experimental Design
     place: 8
@@ -935,7 +935,7 @@ Placings:
     place: 16
   - team: 13
     event: Engineering CAD
-    place: 7
+    place: 8
   - team: 13
     event: Experimental Design
     place: 9
@@ -1151,7 +1151,7 @@ Placings:
     place: 20
   - team: 30
     event: Engineering CAD
-    place: 11
+    place: 10
   - team: 30
     event: Experimental Design
     place: 5
@@ -1224,7 +1224,7 @@ Placings:
     tie: true
   - team: 38
     event: Engineering CAD
-    place: 16
+    place: 20
   - team: 38
     event: Experimental Design
     place: 24
@@ -1296,7 +1296,7 @@ Placings:
     place: 12
   - team: 1
     event: Engineering CAD
-    place: 18
+    place: 16
   - team: 1
     event: Experimental Design
     place: 2
@@ -1369,7 +1369,7 @@ Placings:
     tie: true
   - team: 24
     event: Engineering CAD
-    place: 30
+    place: 26
   - team: 24
     event: Experimental Design
     place: 34
@@ -1441,7 +1441,7 @@ Placings:
     place: 19
   - team: 32
     event: Engineering CAD
-    place: 20
+    place: 19
   - team: 32
     event: Experimental Design
     place: 18
@@ -1513,7 +1513,7 @@ Placings:
     place: 2
   - team: 17
     event: Engineering CAD
-    place: 13
+    place: 11
   - team: 17
     event: Experimental Design
     place: 17
@@ -1585,7 +1585,7 @@ Placings:
     place: 5
   - team: 31
     event: Engineering CAD
-    place: 4
+    place: 15
   - team: 31
     event: Experimental Design
     place: 27
@@ -1657,7 +1657,7 @@ Placings:
     place: 15
   - team: 42
     event: Engineering CAD
-    place: 6
+    place: 3
   - team: 42
     event: Experimental Design
     place: 35
@@ -1729,7 +1729,7 @@ Placings:
     participated: false
   - team: 40
     event: Engineering CAD
-    place: 24
+    place: 25
   - team: 40
     event: Experimental Design
     place: 16
@@ -1801,7 +1801,7 @@ Placings:
     participated: false
   - team: 18
     event: Engineering CAD
-    place: 29
+    place: 24
   - team: 18
     event: Experimental Design
     place: 29
@@ -1873,7 +1873,7 @@ Placings:
     place: 17
   - team: 7
     event: Engineering CAD
-    place: 19
+    place: 21
   - team: 7
     event: Experimental Design
     place: 23
@@ -1945,7 +1945,7 @@ Placings:
     place: 9
   - team: 5
     event: Engineering CAD
-    place: 27
+    place: 30
   - team: 5
     event: Experimental Design
     place: 19
@@ -2089,7 +2089,7 @@ Placings:
     participated: false
   - team: 15
     event: Engineering CAD
-    place: 23
+    place: 29
   - team: 15
     event: Experimental Design
     place: 38
@@ -2161,7 +2161,7 @@ Placings:
     participated: false
   - team: 22
     event: Engineering CAD
-    place: 28
+    place: 23
   - team: 22
     event: Experimental Design
     place: 33
@@ -2451,7 +2451,7 @@ Placings:
     place: 3
   - team: 3
     event: Engineering CAD
-    place: 25
+    place: 28
   - team: 3
     event: Experimental Design
     place: 10
@@ -2595,7 +2595,7 @@ Placings:
     place: 8
   - team: 2
     event: Engineering CAD
-    place: 5
+    place: 12
   - team: 2
     event: Experimental Design
     place: 7
@@ -2739,7 +2739,7 @@ Placings:
     participated: false
   - team: 28
     event: Engineering CAD
-    place: 21
+    place: 17
   - team: 28
     event: Experimental Design
     place: 20
@@ -2955,7 +2955,7 @@ Placings:
     participated: false
   - team: 21
     event: Engineering CAD
-    place: 26
+    place: 27
   - team: 21
     event: Experimental Design
     participated: false
@@ -3532,20 +3532,20 @@ Histograms:
         StDev: '2044.132'
       event: Electric Vehicle
     - start: 41.22
-      width: 82
+      width: 94
       counts:
         - 2
         - 3
         - 3
-        - 1
-        - 9
+        - 4
+        - 7
         - 8
-        - 14
+        - 13
       info:
         Min: '41.22'
-        Max: '610.29'
-        Avg: '427.721'
-        StDev: '149.313'
+        Max: '697.6'
+        Avg: '473.192'
+        StDev: '169.447'
       event: Engineering CAD
     - start: 28
       width: 12
