@@ -756,6 +756,7 @@ Placings:
   - team: 8
     event: Thermodynamics
     place: 4
+    tie: true
   - team: 8
     event: Water Quality
     place: 17
@@ -2549,7 +2550,8 @@ Placings:
     place: 3
   - team: 36
     event: Thermodynamics
-    participated: false
+    place: 4
+    tie: true
   - team: 36
     event: Water Quality
     place: 6
